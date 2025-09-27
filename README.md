@@ -22,9 +22,7 @@ Analyze credit migration, default clustering, and portfolio tail risk using a on
 Install with a virtual environment (Windows, Command Prompt):
 
 ```
-cd "C:\Users\user\Desktop\master qrm\credit risk\assiegmnets\ass1\pythonProject"
-py -3 -m venv .venv
-.venv\Scripts\activate
+
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
