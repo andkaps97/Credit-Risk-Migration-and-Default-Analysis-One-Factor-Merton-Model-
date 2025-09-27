@@ -1,0 +1,17 @@
+Portfolio,Type,Rho,Expected Value,90% VaR,99.5% VaR,90% ES,99.5% ES
+Portfolio_I,Single Issuer,0%,1476.58,28.83,47.88,34.09,60.42
+Portfolio_I,Single Issuer,33%,1476.57,28.83,53.30,35.35,71.27
+Portfolio_I,Single Issuer,66%,1476.62,29.89,57.70,36.50,76.34
+Portfolio_I,Single Issuer,100%,1476.60,22.05,72.39,23.84,95.10
+Portfolio_II,Single Issuer,0%,1329.44,218.40,277.36,230.33,285.01
+Portfolio_II,Single Issuer,33%,1329.39,218.40,331.80,232.45,331.80
+Portfolio_II,Single Issuer,66%,1329.50,218.40,331.80,238.40,331.80
+Portfolio_II,Single Issuer,100%,1329.46,218.40,331.80,249.52,331.80
+Portfolio_I,100 Issuers,0%,1476.57,24.13,25.11,24.48,25.38
+Portfolio_I,100 Issuers,33%,1476.58,26.45,38.04,30.00,43.48
+Portfolio_I,100 Issuers,66%,1476.58,26.94,50.49,33.90,66.09
+Portfolio_I,100 Issuers,100%,1476.57,23.02,69.39,39.39,100.95
+Portfolio_II,100 Issuers,0%,1329.42,174.01,178.04,175.45,179.10
+Portfolio_II,100 Issuers,33%,1329.39,188.90,232.84,203.33,245.83
+Portfolio_II,100 Issuers,66%,1329.34,195.37,280.82,224.34,297.52
+Portfolio_II,100 Issuers,100%,1329.39,221.07,331.80,254.56,331.80
